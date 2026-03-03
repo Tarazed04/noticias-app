@@ -1,5 +1,5 @@
 import { useEffect, useState } from 'react'
-
+import './App.css'
 function App() {
   const [noticias, setNoticias] = useState([])
 
@@ -12,14 +12,10 @@ function App() {
 
   return (
     <div style={{ padding: '20px' }}>
-      <h1>Noticias</h1>
+      <h1>Noticias</h1> 
 
       {noticias.map(noticia => (
-        <div key={noticia.id} style={{
-          border: '1px solid gray',
-          padding: '10px',
-          marginBottom: '15px'
-        }}>
+        <div key={noticia.id} className="noticia">
           <h2>{noticia.titulo}</h2>
 
           {noticia.imagen && (
